@@ -97,8 +97,7 @@ Looking back at this project with what I've since learned about model evaluation
     ├── 03_linear_regression_fit_summary.png
     ├── 04_linear_regression_residuals.png
     ├── 05_glm_fit_summary.png
-    ├── 06_glm_assessment.png
-    └── 07_gam_assessment.png
+    ├── 06_gam_assessment.png
 ```
 
 ## Tools
